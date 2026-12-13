@@ -1,8 +1,8 @@
 ﻿<table border="0">
   <tr>
     <td>
-      <!-- VERSION -->v6.07.10<br>
-      <!-- DATE -->12-Jul-2026<br>
+      <!-- VERSION -->v6.12.10<br>
+      <!-- DATE -->13-Dec-2026<br>
       macOS<br>
       <a href="https://landenlabs.com">Home</a>
     </td>

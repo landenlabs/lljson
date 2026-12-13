@@ -56,7 +56,7 @@
 
 // 4291 - No matching operator delete found
 #pragma warning( disable : 4291 )
-#define VERSION "v6.07.10"
+#define VERSION "v6.12.10"
 
 // Project files
 #include "ll_stdhdr.hpp"
